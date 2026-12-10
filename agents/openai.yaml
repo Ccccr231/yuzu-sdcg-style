@@ -1,0 +1,4 @@
+interface:
+  display_name: "YUZU-SDCG STYLE"
+  short_description: "把已有角色改成有剧情感的柚子社风 Q 版 CG，先确认需求再选稿。"
+  default_prompt: "用 $yuzu-sdcg-style 把这个角色做成 Q 版剧情 CG；先问清需求，不要直接出图。"
